@@ -1,0 +1,14 @@
+name: azkar
+description: تطبيق أذكار - صدقة جارية
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.9.36
+  google_mobile_ads: ^5.0.0
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+flutter:
+  uses-material-design: true
